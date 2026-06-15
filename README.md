@@ -1,30 +1,43 @@
-# Hi, I'm Jun 👋
+# AutoFocus
 
-Backend Developer focused on building reliable and scalable systems.
+Building tools that help teams focus on what matters.
 
-## Tech Stack
+## About
 
-- Java
-- Spring Boot
-- PostgreSQL
-- Redis
-- Docker
-- AWS
+AutoFocus is focused on creating practical software solutions for productivity, automation, and AI-powered workflows.
+
+Our goal is simple:
+
+> Reduce repetitive work. Increase meaningful output.
+
+## What We Build
+
+* AI-powered applications
+* Workflow automation tools
+* Productivity platforms
+* Cloud-native services
+* Internal business solutions
+
+## Technology
+
+* Java
+* Spring Boot
+* PostgreSQL
+* Redis
+* Docker
+* AWS
 
 ## Current Focus
 
-- DevOps
-- Cloud Architecture
-- Security
-- AI Services
+* AI Integration
+* Secure Backend Architecture
+* DevOps Automation
+* Scalable Cloud Infrastructure
 
-## Projects
+## Open Source
 
-### AutoFocus
-AI-powered development and productivity platform.
+Selected components and tools developed as part of the AutoFocus ecosystem will be published here.
 
----
+## Contact
 
-📫 Contact
-
-- GitHub: https://github.com/your-id
+For business inquiries and collaboration opportunities, please reach out through GitHub discussions or repository issues.
